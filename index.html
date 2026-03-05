@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro Sustentável</title>
+    <!-- Link para o CSS (vamos adicionar depois) -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonte do Google Fonts para um visual mais bonito -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Ícones do Font Awesome (para imagens gráficas) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- MENU FIXO NO TOPO -->
+    <nav class="menu">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#dados">Dados</a></li>
+            <li><a href="#greenwashing">Greenwashing</a></li>
+            <li><a href="#circular">Economia Circular</a></li>
+            <li><a href="#impacto">Impacto por Setor</a></li>
+            <li><a href="#conclusao">Conclusão</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <!-- SEÇÃO HOME -->
+        <section id="home" class="section">
+            <div class="container">
+                <h1>FUTURO SUSTENTÁVEL:</h1>
+                <h2>Como manter a economia girando sem que o planeta pare de girar junto?</h2>
+                <p class="destaque">Produção e Meio Ambiente</p>
+                <!-- Imagem ilustrativa -->
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778bdf?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Planeta sustentável" class="img-responsive">
+                <p>Em 2024, o Brasil deu um passo gigante: reduzimos nossas emissões de gases de efeito estufa em 16,7%. Foi a maior queda em 16 anos, principalmente porque o cerco fechou contra o desmatamento na Amazônia.</p>
+                <p>Enquanto o desmatamento caiu, as emissões da nossa indústria e do transporte continuam subindo. No mundo, a previsão para este ano de 2026 ainda é de recordes de temperatura.</p>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DADOS -->
+        <section id="dados" class="section bg-claro">
+            <div class="container">
+                <h2>Números que Não Mentem</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <i class="fas fa-chart-line icone"></i>
+                        <h3>-16,7%</h3>
+                        <p>Queda nas emissões do Brasil em 2024</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-temperature-high icone"></i>
+                        <h3>Recorde</h3>
+                        <p>Temperaturas globais em 2026</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-tree icone"></i>
+                        <h3>Desmatamento</h3>
+                        <p> Caiu, mas indústria e transporte sobem</p>
+                    </div>
+                </div>
+                <p class="citacao">"Estamos apagando o incêndio em um lugar, mas deixando a torneira de CO2 aberta em outro. O equilíbrio que buscamos ainda está bem longe da balança."</p>
+            </div>
+        </section>
+
+        <!-- SEÇÃO GREENWASHING -->
+        <section id="greenwashing" class="section">
+            <div class="container">
+                <h2>Greenwashing: O Teatro Verde</h2>
+                <div class="conteudo-flex">
+                    <div class="texto">
+                        <p>Sabe quando uma empresa gasta mais dinheiro com a propaganda dizendo que é sustentável do que com o projeto ambiental em si? Isso é o teatro verde.</p>
+                        <p>Em 2026, a tolerância para isso acabou. Leis como a <strong>Green Claims Directive</strong> na Europa e novas normas aqui no Brasil estão começando a multar quem usa termos vagos. Produção sustentável exige rastreabilidade. Se uma marca diz que o algodão é orgânico, ela tem que provar o caminho da semente até a loja. O consumidor da nossa geração não quer apenas um selo bonitinho; a gente quer o dado real.</p>
+                        <!-- Botão interativo: ao clicar, mostra mensagem -->
+                        <button id="btnGreenwashing" class="btn-interativo">Saiba mais sobre Greenwashing</button>
+                        <p id="mensagemGreenwashing" class="mensagem-oculta"></p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Fábrica poluindo" class="img-responsive">
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO ECONOMIA CIRCULAR -->
+        <section id="circular" class="section bg-claro">
+            <div class="container">
+                <h2>Economia Circular</h2>
+                <p>Mas como equilibrar produção e natureza na prática? A resposta curta é: <strong>Economia Circular</strong>.</p>
+                <div class="grid-2">
+                    <div>
+                        <p>No modelo antigo, a gente extraía, usava e jogava fora. Em um planeta de recursos finitos, isso é matematicamente impossível de manter.</p>
+                        <p>A nova indústria trabalha para que o resíduo de uma fábrica seja a matéria-prima de outra. Hoje, no Brasil, 60% das indústrias já tentam aplicar isso.</p>
+                        <p><strong>Exemplo:</strong> Setor de eletrônicos. Em vez de minerar mais metal, as empresas criam sistemas de logística reversa para recuperar o ouro e o cobre dos nossos celulares velhos.</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Reciclagem" class="img-responsive">
+                </div>
+                <!-- Interatividade: contador de CO2 economizado -->
+                <div class="interativo">
+                    <h3>Simulador de Economia Circular</h3>
+                    <p>Clique no botão para simular quanto CO2 você ajuda a economizar ao reciclar um celular:</p>
+                    <button id="btnReciclar" class="btn-interativo">Reciclar um celular</button>
+                    <p id="co2Economizado">0 kg de CO2 economizados</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO TABELA DE IMPACTO POR SETOR -->
+        <section id="impacto" class="section">
+            <div class="container">
+                <h2>Impacto por Setor</h2>
+                <p>Para ilustrar melhor, veja exemplos reais de como setores diferentes estão se adaptando. Não é apenas 'caridade ambiental', é eficiência operacional.</p>
+                <div class="tabela-cards" id="cardsSetores">
+                    <!-- Card 1 - Agricultura -->
+                    <div class="card-setor" data-setor="agricultura">
+                        <h3>Agricultura</h3>
+                        <p>Clique para ver detalhes</p>
+                        <div class="detalhes-setor" id="detalhes-agricultura" style="display: none;">
+                            <p><strong>Iniciativa:</strong> Plantio direto e rotação de culturas reduzem emissões em 30%.</p>
+                        </div>
+                    </div>
+                    <!-- Card 2 - Indústria -->
+                    <div class="card-setor" data-setor="industria">
+                        <h3>Indústria</h3>
+                        <p>Clique para ver detalhes</p>
+                        <div class="detalhes-setor" id="detalhes-industria" style="display: none;">
+                            <p><strong>Iniciativa:</strong> Uso de energia renovável e reciclagem de resíduos.</p>
+                        </div>
+                    </div>
+                    <!-- Card 3 - Transporte -->
+                    <div class="card-setor" data-setor="transporte">
+                        <h3>Transporte</h3>
+                        <p>Clique para ver detalhes</p>
+                        <div class="detalhes-setor" id="detalhes-transporte" style="display: none;">
+                            <p><strong>Iniciativa:</strong> Frotas elétricas e logística otimizada.</p>
+                        </div>
+                    </div>
+                    <!-- Card 4 - Eletrônicos -->
+                    <div class="card-setor" data-setor="eletronicos">
+                        <h3>Eletrônicos</h3>
+                        <p>Clique para ver detalhes</p>
+                        <div class="detalhes-setor" id="detalhes-eletronicos" style="display: none;">
+                            <p><strong>Iniciativa:</strong> Logística reversa para metais preciosos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CONCLUSÃO -->
+        <section id="conclusao" class="section bg-claro">
+            <div class="container">
+                <h2>O Amanhã é Agora</h2>
+                <p class="frase-impacto">Não existe lucro em um planeta morto.</p>
+                <p>A pergunta que fica para nós não é mais 'se' o mundo vai mudar, mas 'quão rápido' nós vamos forçar essa mudança. Obrigada.</p>
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Natureza" class="img-responsive">
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Trabalho escolar - 2º ano Ensino Médio - Futuro Sustentável</p>
+    </footer>
+
+    <!-- Link para o JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

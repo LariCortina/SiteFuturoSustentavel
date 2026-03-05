@@ -1,0 +1,280 @@
+/* style.css */
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* Menu fixo no topo */
+.menu {
+    background-color: #2e7d32; /* verde escuro */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #ffeb3b; /* amarelo claro */
+}
+
+/* Ajuste para o conteúdo não ficar escondido atrás do menu */
+section {
+    scroll-margin-top: 60px;
+    padding: 80px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cores de fundo alternadas */
+.bg-claro {
+    background-color: #f1f8e9; /* verde bem clarinho */
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #1b5e20; /* verde escuro */
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #2e7d32;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #ffeb3b; /* amarelo */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+h3 {
+    font-size: 1.3rem;
+    color: #1b5e20;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.destaque {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0277bd; /* azul suave */
+    margin: 20px 0;
+}
+
+.citacao {
+    font-style: italic;
+    background-color: #fff9c4; /* amarelo clarinho */
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #ffb300;
+    font-size: 1.2rem;
+    margin-top: 30px;
+}
+
+.frase-impacto {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1b5e20;
+    text-align: center;
+    margin: 40px 0;
+    text-transform: uppercase;
+}
+
+/* Imagens responsivas */
+.img-responsive {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 20px 0;
+}
+
+/* Cards da seção dados */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    flex: 1 1 250px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.icone {
+    font-size: 3rem;
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+/* Seção greenwashing - flex */
+.conteudo-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+}
+
+.conteudo-flex .texto {
+    flex: 1 1 300px;
+}
+
+.conteudo-flex img {
+    flex: 1 1 300px;
+}
+
+/* Botões interativos */
+.btn-interativo {
+    background-color: #ffeb3b; /* amarelo */
+    color: #1b5e20;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    margin: 10px 0;
+    border: 2px solid #2e7d32;
+}
+
+.btn-interativo:hover {
+    background-color: #fdd835; /* amarelo mais escuro */
+    transform: scale(1.05);
+}
+
+.mensagem-oculta {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #0277bd;
+    display: none;
+}
+
+.mensagem-oculta.visivel {
+    display: block;
+}
+
+/* Grid para economia circular */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Simulador CO2 */
+.interativo {
+    background-color: #c8e6c9; /* verde claro */
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Cards de setor (tabela interativa) */
+.tabela-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.card-setor {
+    background-color: white;
+    border: 2px solid #2e7d32;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.card-setor:hover {
+    background-color: #e8f5e9;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.card-setor h3 {
+    color: #1b5e20;
+}
+
+.detalhes-setor {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #fff9c4;
+    border-radius: 5px;
+    text-align: left;
+}
+
+/* Rodapé */
+footer {
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsividade do menu */
+@media (max-width: 600px) {
+    .menu ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .menu li {
+        margin: 5px 0;
+    }
+}
